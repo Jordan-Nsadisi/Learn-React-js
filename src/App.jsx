@@ -6,7 +6,8 @@ function App() {
   const user = {
     name: "Jhon Doe",
     age: 17,
-    email: "doe@gmail.com"
+    email: "doe@gmail.com",
+    hobbies: ['joué', 'lire', 'coder']
   }
 
   return (
@@ -23,6 +24,13 @@ function App() {
           <div>
             {user.email}
           </div>
+
+          {user.hobbies.map((hobbie, index) => (
+            <div key={index}>
+              {hobbie}
+            </div>
+          ))}
+
         </div>
       </header>
     </div>
