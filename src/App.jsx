@@ -5,9 +5,22 @@ function App() {
 
   const user = {
     name: "Jhon Doe",
-    age: 17,
+    age: 30,
     email: "doe@gmail.com",
     hobbies: ['joué', 'lire', 'coder']
+  }
+
+  const getAgeStyle = (age) => {
+    if (age < 18) {
+      return { background: "red" } //style pour les mineurs
+    }
+    else if (age < 25) {
+      return { background: "brown" } //style pour les jeunes adulte
+    }
+    else {
+      return { background: "gray" } //style deifinitif
+    }
+
   }
 
   return (
@@ -26,7 +39,7 @@ function App() {
           </div>
 
           {user.hobbies.map((hobbie, index) => (
-            <div key={index} className='hobby'>
+            <div key={index} className='hobby' style={getAgeStyle(user.age)}>
               {hobbie}
             </div>
           ))}
