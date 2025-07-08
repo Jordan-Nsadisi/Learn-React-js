@@ -14,19 +14,19 @@ function App() {
     <div>
       <header>
         <h1>Carte utilisateur</h1>
-        <div>
+        <div className='user-card'>
           <div>
             {user.name}
           </div>
           <div>
-            {user.age}
+            {user.age} ans
           </div>
           <div>
             {user.email}
           </div>
 
           {user.hobbies.map((hobbie, index) => (
-            <div key={index}>
+            <div key={index} className='hobby'>
               {hobbie}
             </div>
           ))}
