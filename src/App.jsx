@@ -1,5 +1,8 @@
 
 import './App.css'
+import { Badge } from './pages/components/badge'
+import { CounterEffect } from './pages/components/counterEffect'
+import { Parent } from './pages/components/parent'
 
 function App() {
 
@@ -46,6 +49,32 @@ function App() {
 
         </div>
       </header>
+
+      <main>
+        <h1>Badges en React</h1>
+        <div>
+          <Badge>
+            Principal
+          </Badge>
+          <Badge type="success">
+            success
+          </Badge>
+          <Badge type="warning">
+            warning
+          </Badge>
+          <Badge type="error">
+            error
+          </Badge>
+        </div>
+
+        <div className="divContain">
+          <Parent />
+        </div>
+
+        <div>
+          <CounterEffect/>
+        </div>
+      </main>
     </div>
   )
 }

@@ -1,0 +1,91 @@
+.counterContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: #20252a;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    min-width: 500px;
+    margin: auto;
+    position: relative;
+}
+
+.status {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    background: #4a41ea;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.title {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 15px;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.display {
+    background-color: #fff;
+    border: 1px solid #4a41ea;
+    border-radius: 10px;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30%;
+}
+
+.count {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.buttonColorRed {
+    background-color: #f44336;
+}
+
+.buttonColorGreen {
+    background-color: #4caf50;
+}
+
+.countColorRed {
+    background-color: #f44336;
+}
+
+.countColorGreen {
+    background-color: #4caf50;
+}
+
+.ColorRed {
+    color: #f44336;
+}
+
+.ColorGreen {
+    color: #4caf50;
+}
+
+.buttonColorReset {
+    background: none;
+    border: 1px solid #4b545d;
+}
+
+.buttonColorReset:hover {
+    background: #4b545d;
+}
+
+.buttonContainer {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
